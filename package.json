@@ -1,0 +1,12 @@
+{
+  "name": "sovdash-telegram-broadcaster",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone GitHub Actions broadcaster publishing newly ingested Sovereign Observatory signals with media to a reply-locked Telegram group.",
+  "scripts": {
+    "broadcast": "node scripts/broadcast_to_telegram.mjs",
+    "dry-run": "DRY_RUN=1 node scripts/broadcast_to_telegram.mjs",
+    "lock-group": "node scripts/lock_telegram_group.mjs"
+  }
+}
