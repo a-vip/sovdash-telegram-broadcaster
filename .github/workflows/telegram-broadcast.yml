@@ -2,7 +2,9 @@ name: Broadcast Sovereign Signals to Telegram
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '7,22,37,52 * * * *'
+  repository_dispatch:
+    types: [new-signals]
   workflow_dispatch:
     inputs:
       force_send_latest:
